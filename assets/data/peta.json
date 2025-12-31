@@ -1,0 +1,127 @@
+{
+    "schools": [
+        {
+            "id": 1,
+            "nama": "SD Negeri 1 Sleman",
+            "koordinat": [
+                -7.7956,
+                110.3695
+            ],
+            "kabupaten": "Sleman"
+        },
+        {
+            "id": 2,
+            "nama": "SMP Negeri 2 Bantul",
+            "koordinat": [
+                -7.8846,
+                110.3305
+            ],
+            "kabupaten": "Bantul"
+        },
+        {
+            "id": 3,
+            "nama": "SMA Negeri 1 Kulon Progo",
+            "koordinat": [
+                -7.7924,
+                110.0044
+            ],
+            "kabupaten": "Kulon Progo"
+        }
+    ],
+    "disasterPoints": [
+        {
+            "id": 1,
+            "nama": "Zona Rawan Longsor",
+            "koordinat": [
+                -7.8,
+                110.4
+            ],
+            "kabupaten": "Sleman",
+            "jenis": "Longsor"
+        },
+        {
+            "id": 2,
+            "nama": "Zona Rawan Banjir",
+            "koordinat": [
+                -7.9,
+                110.3
+            ],
+            "kabupaten": "Bantul",
+            "jenis": "Banjir"
+        },
+        {
+            "id": 3,
+            "nama": "Zona Rawan Gempa",
+            "koordinat": [
+                -7.7,
+                110.0
+            ],
+            "kabupaten": "Kulon Progo",
+            "jenis": "Gempa Bumi"
+        }
+    ],
+    "facilities": [
+        {
+            "id": 1,
+            "nama": "Posko BPBD Sleman",
+            "koordinat": [
+                -7.7956,
+                110.3695
+            ],
+            "kabupaten": "Sleman",
+            "jenis": "Posko Utama"
+        },
+        {
+            "id": 2,
+            "nama": "Gudang Logistik Bantul",
+            "koordinat": [
+                -7.8846,
+                110.3305
+            ],
+            "kabupaten": "Bantul",
+            "jenis": "Gudang Bantuan"
+        },
+        {
+            "id": 3,
+            "nama": "Pusat Evakuasi Wonosari",
+            "koordinat": [
+                -7.9666,
+                110.6027
+            ],
+            "kabupaten": "Gunung Kidul",
+            "jenis": "Pusat Evakuasi"
+        }
+    ],
+    "kecamatan": [
+        {
+            "id": 1,
+            "nama": "Kecamatan Mlati",
+            "koordinat": [
+                -7.75,
+                110.35
+            ],
+            "kabupaten": "Sleman",
+            "status": "Sigap Bencana"
+        },
+        {
+            "id": 2,
+            "nama": "Kecamatan Piyungan",
+            "koordinat": [
+                -7.85,
+                110.32
+            ],
+            "kabupaten": "Bantul",
+            "status": "Sigap Bencana"
+        },
+        {
+            "id": 3,
+            "nama": "Kecamatan Wates",
+            "koordinat": [
+                -7.79,
+                110.00
+            ],
+            "kabupaten": "Kulon Progo",
+            "status": "Dalam Proses"
+        }
+    ]
+}

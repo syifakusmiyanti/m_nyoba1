@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sekolah Tanggap Bencana - BPBD DIY</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="../assets/css/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+            <a class="navbar-brand" href="../index.html">
+                <i class="fas fa-shield-alt me-2"></i>BPBD DIY
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="../index.html">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="#">Sekolah Tanggap Bencana</a></li>
+                    <li class="nav-item"><a class="nav-link" href="peta.html">Peta</a></li>
+                    <li class="nav-item"><a class="nav-link" href="dashboard.html">Dashboard</a></li>
+                    <li class="nav-item"><a class="nav-link" href="kecamatan.html">Kecamatan</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <section class="bg-primary text-white py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <h1><i class="fas fa-school me-3"></i>Sekolah Tanggap Bencana</h1>
+                    <p class="lead">Database sekolah-sekolah di DIY yang telah menerapkan program tanggap bencana</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Content -->
+    <section class="py-5">
+        <div class="container">
+            <!-- Search and Filter -->
+            <div class="row mb-4">
+                <div class="col-md-6">
+                    <input type="text" class="form-control" id="searchSchool" placeholder="Cari sekolah...">
+                </div>
+                <div class="col-md-3">
+                    <select class="form-select" id="kabupatenFilter">
+                        <option value="">Semua Kabupaten</option>
+                        <option value="sleman">Sleman</option>
+                        <option value="bantul">Bantul</option>
+                        <option value="kulonprogo">Kulon Progo</option>
+                        <option value="gunungkidul">Gunung Kidul</option>
+                        <option value="yogyakarta">Kota Yogyakarta</option>
+                    </select>
+                </div>
+                <div class="col-md-3">
+                    <select class="form-select" id="tingkatFilter">
+                        <option value="">Semua Tingkat</option>
+                        <option value="sd">SD</option>
+                        <option value="smp">SMP</option>
+                        <option value="sma">SMA/SMK</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Schools List -->
+            <div class="row" id="schoolsList">
+                <!-- Schools will be loaded here -->
+            </div>
+
+            <!-- Pagination -->
+            <nav aria-label="Schools pagination" class="mt-4">
+                <ul class="pagination justify-content-center" id="pagination">
+                    <!-- Pagination will be generated here -->
+                </ul>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container text-center">
+            <p>&copy; 2024 BPBD DIY. Semua hak dilindungi.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../assets/js/sekolah.js"></script>
+</body>
+
+</html>

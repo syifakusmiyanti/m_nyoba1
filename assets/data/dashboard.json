@@ -1,0 +1,103 @@
+{
+    "statistics": {
+        "totalSchools": 156,
+        "totalDisasters": 89,
+        "totalKecamatan": 78,
+        "totalFacilities": 45
+    },
+    "disasterTypes": {
+        "labels": [
+            "Banjir",
+            "Longsor",
+            "Gempa Bumi",
+            "Kebakaran",
+            "Angin Puting Beliung",
+            "Lainnya"
+        ],
+        "data": [
+            35,
+            28,
+            12,
+            8,
+            4,
+            2
+        ]
+    },
+    "disasterByRegion": {
+        "labels": [
+            "Sleman",
+            "Bantul",
+            "Kulon Progo",
+            "Gunung Kidul",
+            "Yogyakarta"
+        ],
+        "data": [
+            25,
+            22,
+            18,
+            15,
+            9
+        ]
+    },
+    "schoolsByLevel": {
+        "labels": [
+            "SD",
+            "SMP",
+            "SMA/SMK"
+        ],
+        "data": [
+            89,
+            45,
+            22
+        ]
+    },
+    "kecamatanStatus": {
+        "labels": [
+            "Sigap Bencana",
+            "Dalam Proses",
+            "Belum"
+        ],
+        "data": [
+            45,
+            25,
+            8
+        ]
+    },
+    "recentDisasters": [
+        {
+            "tanggal": "2024-01-15",
+            "jenis": "Banjir",
+            "lokasi": "Sleman",
+            "korban": "50 KK",
+            "status": "Selesai"
+        },
+        {
+            "tanggal": "2024-01-12",
+            "jenis": "Longsor",
+            "lokasi": "Bantul",
+            "korban": "20 KK",
+            "status": "Dalam Penanganan"
+        },
+        {
+            "tanggal": "2024-01-10",
+            "jenis": "Kebakaran",
+            "lokasi": "Yogyakarta",
+            "korban": "3 Rumah",
+            "status": "Selesai"
+        },
+        {
+            "tanggal": "2024-01-08",
+            "jenis": "Angin Puting Beliung",
+            "lokasi": "Kulon Progo",
+            "korban": "15 KK",
+            "status": "Selesai"
+        },
+        {
+            "tanggal": "2024-01-05",
+            "jenis": "Banjir",
+            "lokasi": "Gunung Kidul",
+            "korban": "30 KK",
+            "status": "Dalam Penanganan"
+        }
+    ]
+}

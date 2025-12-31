@@ -1,0 +1,134 @@
+[
+    {
+        "id": 1,
+        "nama": "SD Negeri 1 Sleman",
+        "kabupaten": "sleman",
+        "tingkat": "sd",
+        "alamat": "Jl. Malioboro No. 1, Sleman",
+        "koordinat": [
+            -7.7956,
+            110.3695
+        ],
+        "status": "Aktif",
+        "kontak": "0274-123456",
+        "fasilitas": [
+            "Ruang Evakuasi",
+            "Alat Pemadam",
+            "Kit P3K"
+        ],
+        "program": [
+            "Simulasi Evakuasi",
+            "Pelatihan Pertolongan Pertama"
+        ]
+    },
+    {
+        "id": 2,
+        "nama": "SMP Negeri 2 Bantul",
+        "kabupaten": "bantul",
+        "tingkat": "smp",
+        "alamat": "Jl. Parangtritis No. 15, Bantul",
+        "koordinat": [
+            -7.8846,
+            110.3305
+        ],
+        "status": "Aktif",
+        "kontak": "0274-234567",
+        "fasilitas": [
+            "Pos Komando",
+            "Genset",
+            "Radio Komunikasi"
+        ],
+        "program": [
+            "Pendidikan Keselamatan",
+            "Tim SAR Sekolah"
+        ]
+    },
+    {
+        "id": 3,
+        "nama": "SMA Negeri 1 Kulon Progo",
+        "kabupaten": "kulonprogo",
+        "tingkat": "sma",
+        "alamat": "Jl. Wates No. 20, Kulon Progo",
+        "koordinat": [
+            -7.7924,
+            110.0044
+        ],
+        "status": "Aktif",
+        "kontak": "0274-345678",
+        "fasilitas": [
+            "Ruang Kontrol",
+            "Alat Deteksi Gempa",
+            "Perahu Karet"
+        ],
+        "program": [
+            "Kajian Risiko Bencana",
+            "Relawan Tanggap Bencana"
+        ]
+    },
+    {
+        "id": 4,
+        "nama": "SD Negeri 3 Gunung Kidul",
+        "kabupaten": "gunungkidul",
+        "tingkat": "sd",
+        "alamat": "Jl. Wonosari No. 5, Gunung Kidul",
+        "koordinat": [
+            -7.9666,
+            110.6027
+        ],
+        "status": "Aktif",
+        "kontak": "0274-456789",
+        "fasilitas": [
+            "Tenda Evakuasi",
+            "Sistem Early Warning",
+            "Apotek"
+        ],
+        "program": [
+            "Latihan Evakuasi",
+            "Edukasi Bencana"
+        ]
+    },
+    {
+        "id": 5,
+        "nama": "SMP Negeri 4 Yogyakarta",
+        "kabupaten": "yogyakarta",
+        "tingkat": "smp",
+        "alamat": "Jl. Malioboro No. 50, Yogyakarta",
+        "koordinat": [
+            -7.7956,
+            110.3695
+        ],
+        "status": "Aktif",
+        "kontak": "0274-567890",
+        "fasilitas": [
+            "Ruang Pertemuan Darurat",
+            "Alat Komunikasi",
+            "Kendaraan Evakuasi"
+        ],
+        "program": [
+            "Simulasi Bencana",
+            "Pelatihan Keselamatan"
+        ]
+    },
+    {
+        "id": 6,
+        "nama": "SMA Negeri 2 Sleman",
+        "kabupaten": "sleman",
+        "tingkat": "sma",
+        "alamat": "Jl. Magelang No. 25, Sleman",
+        "koordinat": [
+            -7.7156,
+            110.3555
+        ],
+        "status": "Aktif",
+        "kontak": "0274-678901",
+        "fasilitas": [
+            "Pusat Komando",
+            "Drone",
+            "Sistem Monitoring"
+        ],
+        "program": [
+            "Penelitian Risiko",
+            "Komunitas Tanggap Bencana"
+        ]
+    }
+]
